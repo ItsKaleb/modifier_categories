@@ -1,0 +1,10 @@
+# Files Godot generates when the mod folder is linked into a project
+.godot/
+*.import
+*.uid
+*.translation
+
+# Local only, never committed: build output, tools, and the decompiled game project used for testing
+/build/
+/.tools/
+/decompiled/
