@@ -1,0 +1,27 @@
+{
+  "name": "ModifierCategories",
+  "namespace": "ItsKaleb",
+  "version_number": "0.1.0",
+  "description": "Adds a pantry where ingredients hold one modifier from each category.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "ItsKaleb"
+      ],
+      "tags": [],
+      "description_rich": "",
+      "optional_dependencies": [],
+      "load_before": [],
+      "incompatibilities": [],
+      "compatible_mod_loader_version": [
+        "7.0.0"
+      ],
+      "compatible_game_version": [
+        "1.0.1"
+      ],
+      "config_schema": {}
+    }
+  }
+}
